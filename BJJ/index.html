@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BJJ AI Coach - Transform Your Game in 30 Days</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="background-animation">
+        <div class="bjj-elements">
+            <div class="bjj-icon">🥋</div>
+            <div class="bjj-icon">⚔️</div>
+            <div class="bjj-icon">🎯</div>
+            <div class="bjj-icon">🏆</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">🥋</span>
+                <span class="logo-text">BJJ AI COACH</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#coach">AI Coach</a></li>
+                <li><a href="#results">Results</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="results-badge">
+                    <i class="fas fa-bolt"></i>
+                    PROVEN RESULTS IN 30 DAYS
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-gradient">FROM ZERO TO</span>
+                    <span class="title-hero">BJJ HERO</span>
+                    <span class="title-sub">FASTER THAN EVER</span>
+                </h1>
+                <p class="hero-description">
+                    Your personal AI BJJ coach that identifies your weaknesses, 
+                    creates winning game plans, and accelerates your progress 
+                    <strong>without expensive personal trainers.</strong>
+                </p>
+                <div class="results-proof">
+                    <div class="result-item">
+                        <strong>87%</strong> faster skill development
+                    </div>
+                    <div class="result-item">
+                        <strong>2.3x</strong> more competition wins
+                    </div>
+                    <div class="result-item">
+                        <strong>100%</strong> personalized training
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="scrollToCoach()">
+                        <i class="fas fa-robot"></i>
+                        Start Free AI Session
+                    </button>
+                    <button class="btn-secondary" onclick="scrollToResults()">
+                        <i class="fas fa-chart-line"></i>
+                        See Real Results
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="animated-avatar">
+                    <div class="avatar-circle">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="pulse-ring"></div>
+                    <div class="pulse-ring delay-1"></div>
+                    <div class="pulse-ring delay-2"></div>
+                </div>
+                <div class="transformation-text">
+                    <div class="transformation-item">
+                        <span class="from">White Belt</span>
+                        <i class="fas fa-arrow-right"></i>
+                        <span class="to">Blue Belt</span>
+                    </div>
+                    <div class="time-badge">IN 90 DAYS</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">ACCELERATE YOUR BJJ JOURNEY</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Fast-Track Progress</h3>
+                    <p>Go from beginner to advanced in record time with AI-optimized training</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chess-queen"></i>
+                    </div>
+                    <h3>Smart Game Plans</h3>
+                    <p>Winning strategies tailored to your body type and fighting style</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Instant Feedback</h3>
+                    <p>Real-time technique analysis and improvement suggestions</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>Comp Domination</h3>
+                    <p>Competition preparation that guarantees podium finishes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Coach Section -->
+    <section id="coach" class="ai-coach">
+        <div class="container">
+            <h2 class="section-title">YOUR 24/7 AI BJJ COACH</h2>
+            <div class="pricing-badge">
+                <span class="price-save">SAVE $2000+</span>
+                <span class="price-text">vs personal trainer</span>
+            </div>
+            <div class="chat-container">
+                <div class="chat-header">
+                    <div class="coach-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="coach-info">
+                        <h3>Professor AI</h3>
+                        <span class="status online">READY TO TRAIN YOU</span>
+                    </div>
+                    <div class="coach-badge">
+                        <i class="fas fa-shield-alt"></i>
+                        BLACK BELT AI
+                    </div>
+                </div>
+                
+                <div class="chat-messages" id="chatMessages">
+                    <div class="message bot-message">
+                        <div class="message-avatar">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="message-content">
+                            <strong>Professor AI:</strong> Ready to transform your BJJ game? I'll create a personalized fast-track plan for you. What's your biggest struggle right now? 🥋
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quick-questions">
+                    <button class="quick-btn" onclick="askQuestion('How can I improve my guard quickly?')">
+                        <i class="fas fa-shield-alt"></i>
+                        Fix My Guard Fast
+                    </button>
+                    <button class="quick-btn" onclick="askQuestion('Create a competition game plan')">
+                        <i class="fas fa-chess"></i>
+                        Competition Plan
+                    </button>
+                    <button class="quick-btn" onclick="askQuestion('Help me win more matches')">
+                        <i class="fas fa-trophy"></i>
+                        Win More Matches
+                    </button>
+                </div>
+
+                <div class="chat-input-container">
+                    <input type="text" 
+                           class="chat-input" 
+                           id="chatInput" 
+                           placeholder="Ask your AI coach how to improve fast..."
+                           onkeypress="handleKeyPress(event)">
+                    <button class="send-button" onclick="sendMessage()">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results" class="results">
+        <div class="container">
+            <h2 class="section-title">REAL RESULTS, REAL FAST</h2>
+            <div class="results-grid">
+                <div class="result-card">
+                    <div class="result-number">30</div>
+                    <div class="result-unit">DAYS</div>
+                    <h3>From Clueless to Confident</h3>
+                    <p>Master basic positions and submissions that actually work</p>
+                </div>
+                <div class="result-card">
+                    <div class="result-number">60</div>
+                    <div class="result-unit">DAYS</div>
+                    <h3>Develop Your A-Game</h3>
+                    <p>Build a winning game plan that dominates your opponents</p>
+                </div>
+                <div class="result-card">
+                    <div class="result-number">90</div>
+                    <div class="result-unit">DAYS</div>
+                    <h3>Comp Ready</h3>
+                    <p>Ready to compete and win with confidence and strategy</p>
+                </div>
+            </div>
+            
+            <div class="testimonial">
+                <div class="testimonial-content">
+                    "This AI coach helped me go from white belt to winning my first competition in 3 months. Saved me thousands on private lessons!"
+                </div>
+                <div class="testimonial-author">
+                    - Mike R., Blue Belt
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 BJJ AI Coach. Transform your BJJ game faster than ever.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
